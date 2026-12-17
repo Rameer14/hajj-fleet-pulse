@@ -1,0 +1,11 @@
+erDiagram
+    carrier ||--o{ bus : carrier_id
+    company ||--o{ bus : company_id
+    bus ||--o{ bus_plan : b_id
+    plan ||--o{ bus_plan : plan_id
+    company ||--o{ office : company_id
+    office ||--o{ plan : office_id
+    plan_type ||--o{ plan : plan_type_id
+    transport_type ||--o{ plan : transport_type_id
+    plan ||--o{ plan_zone : plan_id
+    zone ||--o{ plan_zone : zone_id

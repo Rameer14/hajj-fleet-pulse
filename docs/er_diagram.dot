@@ -1,0 +1,16 @@
+﻿digraph ref_er_diagram {
+    rankdir=LR;
+    node [shape=box, style="rounded,filled", fillcolor="#F8FAFC", fontname="Consolas", fontsize=10];
+    edge [fontname="Consolas", fontsize=9, color="#334155"];
+
+  "carrier" -> "bus" [label="carrier_id"];
+  "company" -> "bus" [label="company_id"];
+  "bus" -> "bus_plan" [label="b_id"];
+  "plan" -> "bus_plan" [label="plan_id"];
+  "company" -> "office" [label="company_id"];
+  "office" -> "plan" [label="office_id"];
+  "plan_type" -> "plan" [label="plan_type_id"];
+  "transport_type" -> "plan" [label="transport_type_id"];
+  "plan" -> "plan_zone" [label="plan_id"];
+  "zone" -> "plan_zone" [label="zone_id"];
+}
